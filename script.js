@@ -50,6 +50,7 @@ function populateTable() {
         tableBody.appendChild(row);
     });
 
+    
    
     document.querySelectorAll('.remove-btn').forEach(button => {
         button.addEventListener('click', (e) => {
